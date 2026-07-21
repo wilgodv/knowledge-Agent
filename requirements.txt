@@ -1,0 +1,13 @@
+# AutoDL 镜像应预装支持 CUDA 的 PyTorch；本文件不重复安装 torch。
+setuptools<81
+python-docx==1.2.0
+xlrd==2.0.2
+transformers==5.12.1
+sentence-transformers==5.6.0
+qdrant-client==1.18.0
+jieba==0.42.1
+rank-bm25==0.2.2
+gradio==6.19.0
+openai==2.44.0
+numpy==2.5.0
+modelscope==1.38.0
